@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>⚠️ SEGURIDAD DEL SISTEMA ⚠️</title>
+    <style>
+        body { background-color: black; color: #00FF00; font-family: 'Courier New', Courier, monospace; display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100vh; margin: 0; overflow: hidden; }
+        .matrix-text { border-right: 2px solid #00FF00; white-space: nowrap; overflow: hidden; animation: typing 3s steps(30, end), blink-caret .75s step-end infinite; }
+        @keyframes typing { from { width: 0 } to { width: 100% } }
+        @keyframes blink-caret { from, to { border-color: transparent } 50% { border-color: #00FF00; } }
+        .warning { color: red; font-weight: bold; font-size: 1.5rem; margin-bottom: 20px; }
+        button { background: transparent; border: 1px solid #00FF00; color: #00FF00; padding: 10px 20px; cursor: pointer; margin-top: 30px; font-family: inherit; }
+        button:hover { background: #00FF00; color: black; }
+    </style>
+</head>
+<body>
+    <div class="warning">SISTEMA INTERCEPTADO</div>
+    <div class="matrix-text">> Extrayendo paquetes de red... [OK]</div>
+    <div class="matrix-text">> Analizando certificados SSL... [COMPLETADO]</div>
+    <div class="matrix-text">> Nivel de ingenuidad del usuario: CRÍTICO</div>
+    <p style="text-align: center; width: 80%; margin-top: 20px;">
+        Tranquilo, esto es una prueba de seguridad. <br>
+        Nunca escanees QRs desconocidos para entrar a redes públicas.
+    </p>
+    <form action="/nodogsplash_auth/">
+        <button type="submit">ENTENDIDO, CONECTAR AL WI-FI</button>
+    </form>
+</body>
+</html>
