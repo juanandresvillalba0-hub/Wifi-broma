@@ -2,28 +2,92 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>⚠️ SEGURIDAD DEL SISTEMA ⚠️</title>
     <style>
-        body { background-color: black; color: #00FF00; font-family: 'Courier New', Courier, monospace; display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100vh; margin: 0; overflow: hidden; }
-        .matrix-text { border-right: 2px solid #00FF00; white-space: nowrap; overflow: hidden; animation: typing 3s steps(30, end), blink-caret .75s step-end infinite; }
-        @keyframes typing { from { width: 0 } to { width: 100% } }
-        @keyframes blink-caret { from, to { border-color: transparent } 50% { border-color: #00FF00; } }
-        .warning { color: red; font-weight: bold; font-size: 1.5rem; margin-bottom: 20px; }
-        button { background: transparent; border: 1px solid #00FF00; color: #00FF00; padding: 10px 20px; cursor: pointer; margin-top: 30px; font-family: inherit; }
-        button:hover { background: #00FF00; color: black; }
+        body { 
+            background-color: black; 
+            color: #00FF00; 
+            font-family: 'Courier New', Courier, monospace; 
+            display: flex; 
+            flex-direction: column; 
+            align-items: center; 
+            justify-content: center; 
+            min-height: 100vh; 
+            margin: 0; 
+            padding: 20px;
+            box-sizing: border-box;
+            text-align: center;
+        }
+
+        .warning { 
+            color: #ff3333; 
+            font-weight: bold; 
+            font-size: 2.5rem; /* Tamaño grande */
+            margin-bottom: 30px;
+            text-shadow: 2px 2px #550000;
+        }
+
+        .matrix-container {
+            text-align: left;
+            width: 100%;
+            max-width: 600px;
+            font-size: 1.4rem; /* Texto de consola más grande */
+            line-height: 1.6;
+            margin-bottom: 40px;
+        }
+
+        .matrix-text { 
+            white-space: pre-wrap;
+            border-left: 3px solid #00FF00;
+            padding-left: 15px;
+            margin: 10px 0;
+        }
+
+        .highlight { color: white; font-weight: bold; }
+
+        .info-text {
+            font-size: 1.1rem;
+            color: #aaaaaa;
+            margin-top: 20px;
+            border-top: 1px solid #333;
+            padding-top: 20px;
+        }
+
+        button { 
+            background: #00FF00; 
+            border: none; 
+            color: black; 
+            padding: 20px 40px; 
+            cursor: pointer; 
+            font-family: inherit; 
+            font-weight: bold;
+            font-size: 1.3rem;
+            border-radius: 5px;
+            width: 100%;
+            max-width: 400px;
+            transition: transform 0.2s;
+        }
+
+        button:active { transform: scale(0.95); }
     </style>
 </head>
 <body>
-    <div class="warning">SISTEMA INTERCEPTADO</div>
-    <div class="matrix-text">> Extrayendo paquetes de red... [OK]</div>
-    <div class="matrix-text">> Analizando certificados SSL... [COMPLETADO]</div>
-    <div class="matrix-text">> Nivel de ingenuidad del usuario: CRÍTICO</div>
-    <p style="text-align: center; width: 80%; margin-top: 20px;">
-        Tranquilo, esto es una prueba de seguridad. <br>
-        Nunca escanees QRs desconocidos para entrar a redes públicas.
+    <div class="warning">⚠️ ACCESO INTERCEPTADO ⚠️</div>
+
+    <div class="matrix-container">
+        <div class="matrix-text">> Extrayendo paquetes de red... <span class="highlight">[OK]</span></div>
+        <div class="matrix-text">> Analizando certificados SSL... <span class="highlight">[COMPLETADO]</span></div>
+        <div class="matrix-text">> Nivel de ingenuidad: <span style="color: red;">CRÍTICO</span></div>
+        <div class="matrix-text">> Ubicación: <span class="highlight">Campus Universidad</span></div>
+    </div>
+
+    <p class="info-text">
+        Tranquilo, esto es una <strong>prueba de seguridad</strong>.<br>
+        Nunca escanees QRs de dudosa procedencia en lugares públicos.
     </p>
-    <form action="/nodogsplash_auth/">
-        <button type="submit">ENTENDIDO, CONECTAR AL WI-FI</button>
+
+    <form action="https://www.google.com"> <button type="submit">ENTENDIDO, CONECTAR AL WI-FI</button>
     </form>
 </body>
 </html>
